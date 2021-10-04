@@ -1,1 +1,19 @@
-Welcome to the MACC wiki!
+# Microbubble Acoustic Characterisation Chamber (MACC)
+
+The Microbubble Acoustic Characterisation Chamber (MACC) is a chamber designed to facilitate the in-vitro characterisation of contrast agents. The chamber allows the incorporation of upto 6 single element NDT transducers. Currently, housings exist for Olympus Videoscan transducers in the standard case style. The transducer housing holds the transducer at a fixed ~35 mm distance from the centre of the chamber. In addition to the transducer housings, the chamber features inlet and outlet housings to allow flow focusing of the sample in the chamber. Finally, a viewing window is incorporated to give a limited view inside the chamber. It is recommended that researchers interested in adopting the chamber, read the paper describing the original chamber and an experiment to measure the acoustic scattering of SonoVue®¹.
+
+![MACC](./assets/images/macc.jpg "MACC")
+
+## A Note on Manufacturing
+
+The original MACC was manufactured using an Objet1000 Multi-Material PolyJet 3D Printer in Vero material. It is recommended that test parts are printed prior to printing the full design because slight alterations to the original designs may be required to account for variations in manufacturing tolerances. Whilst the original MACC was printed in white material, clear material may give more visibility within the chamber. This would be helpful, for instance, in locating air bubbles that require removal prior to an experiment.
+
+## Assembly
+
+The assembly guide can be found [here](./AssemblyGuide.md).
+
+## License
+
+Revisit: need to add the license here - TBD.
+
+[1] Revisit: Insert paper reference when published.
