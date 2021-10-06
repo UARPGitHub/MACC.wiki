@@ -4,7 +4,7 @@
 
 ![MACC Parts Diagram](./assets/images/macc_parts_diagram.png "MACC Parts Diagram")
 
-| Reference | Description                                             | Part No. | File                           | Quantity |
+| Reference | Description                                             | Part No. | Output File                    | Quantity |
 | --------- | ------------------------------------------------------- | -------- | ------------------------------ | -------- |
 | [1]       | Central Octagonal Chamber                               | MACC01   | mb_chamber.stl                 | 1        |
 | [2]       | Blank Insert for Housing Acoustic Absorber or Reflector | MACC02   | blank_housing.stl              | 6        |
