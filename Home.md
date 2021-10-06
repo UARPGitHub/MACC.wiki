@@ -6,7 +6,7 @@ The Microbubble Acoustic Characterisation Chamber (MACC) is a chamber designed t
 
 ## A Note on Manufacturing
 
-The original MACC was manufactured using an Objet1000 Multi-Material PolyJet 3D Printer in Vero material. It is recommended that test parts are printed prior to printing the full design because slight alterations to the original designs may be required to account for variations in manufacturing tolerances. Whilst the original MACC was printed in white material, clear material may give more visibility within the chamber. This would be helpful, for instance, in locating air bubbles that require removal prior to an experiment.
+The original MACC was manufactured using an Objet1000 Multi-Material PolyJet 3D Printer in Vero™ material. It is recommended that test parts are printed prior to printing the full design because slight alterations to the original designs may be required to account for variations in manufacturing tolerances. Whilst the original MACC was printed in white material, clear material may give more visibility within the chamber. This would be helpful, for instance, in locating air bubbles that require removal prior to an experiment.
 
 ## Assembly
 
