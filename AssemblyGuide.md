@@ -37,38 +37,60 @@
 
 Insert the M3 Brass Threaded Inserts [12] into the 4 mm holes in the Central Octagonal Chamber [1] on all 10 faces of the chamber. The total number of inserts required for this stage is 48. Ensure the inserts are flush with the face of the chamber by pressing firmly against a hard flat surface. The knurled surface and expansion slots will provide self-locking pressure on the housing screws when eventually inserted.
 
+![Brass Inserts in Face 0](./assets/images/brass_insert_0.jpg "Brass Inserts in Face 0")
+![Brass Inserts in Face 1](./assets/images/brass_insert_1.jpg "Brass Inserts in Face 1")
+
 ## Step 2
 
 Locate the Clear Cast Acrylic Disc [10] in the inset provided in the Inspection Window Housing [4]. The disc should sit flush with the inner surface of the housing. Although the housing will eventually be secured in the chamber with a Neoprene gasket, it may be beneficial to use an appropriate adhesive to adhere the disc to the housing. If used, the adhesive should be chosen to provide a waterproof seal around the window. The process should be repeated for both housings.
+
+![Acrylic Disc in Inspection Window Housing](./assets/images/inspection_window_0.jpg "Acrylic Disc in Inspection Window Housing")
 
 ## Step 3
 
 Align the holes in the Inspection Window Neoprene Gasket [9] with the appropriate threaded inserts in the Central Octagonal Chamber [1]. Align the Inspection Window Housing [4] (complete with the disc inserted) with the holes in the Inspection Window Neoprene Gasket and secure loosely in place using 8 Hex Socket Cap Screws [11]. Carefully tighten the screws in turn to create a watertight seal between the housing and the chamber. The process should be repeated for both housings.
 
+![Inspection Window Gasket](./assets/images/inspection_window_1.jpg "Inspection Window Gasket")
+![Inspection Window Assembled](./assets/images/inspection_window_2.jpg "Inspection Window Assembled")
+
 ## Step 4
 
-Using a 1/4-28 UNF threading tap, create a thread in the hole provided at the top of the Outlet Housing [5]. Take care not to damage the housing in the process. Use a starter or taper tap followed by a bottom tap. Populate the threaded hole with the Female Luer [14]. To provide a watertight seal, it may be necessary to apply a small amount of PTFE Tape [13] to the Female Luer thread.
+Using a 1/4-28 UNF threading tap, create a thread in the hole provided at the top of the Outlet Housing [5]. Take care not to damage the housing in the process. Use a starter or taper tap followed by a bottom tap. Populate the threaded hole with the Female Luer [14]. To provide a watertight seal, it may be necessary to apply a small amount of PTFE Tape [13] to the Female Luer UNF thread.
+
+![Outlet Housing Threaded](./assets/images/outlet_housing_0.jpg "Outlet Housing Threaded")
+![Outlet Housing Populated](./assets/images/outlet_housing_1.jpg "Outlet Housing Populated")
 
 ## Step 5
 
 Repeat the process used in Step 4 for the Inlet Housing [6] so that two Female Luer [14] adapters are populated in the housing. Insert one M3 Brass Threaded Insert [12] into the 4 mm hole in the back of the housing. This thread can be used to secure the chamber in a stand. Alternatively, a clamp can be used to secure the chamber in a stand.
 
+![Inlet Housing Populated](./assets/images/inlet_housing_0.jpg "Inlet Housing Populated")
+![Inlet Housing Brass Insert](./assets/images/inlet_housing_1.jpg "Inlet Housing Brass Insert")
+
 ## Step 6
 
 Insert the Inlet Nozzle [7] into the Inlet Housing [6] ensuring correct alignment of the nozzle with the sample inlet channel. The Inlet Nozzle has been designed to slide into the housing with enough resistance to maintain it's location during an experiment. The Inlet Nozzle features a groove for incorporation of an approriate sized O-Ring if more resistance is required. Alternatively, PTFE Tape [13] can be used.
+
+![Inlet Housing Nozzle](./assets/images/inlet_housing_2.jpg "Inlet Housing Nozzle")
 
 ## Step 7
 
 Locate Housing Gaskets [8] on the Blank Inserts [2], Transducer Housings [3], Inlet Housing [6], and Outlet Housing [5]. The Blank Inserts can be modified to provide absorbers or reflectors as required using appropriate materials.
 
+![Outlet Housing Gasket](./assets/images/outlet_housing_2.jpg "Outlet Housing Gasket")
+![Inlet Housing Gasket](./assets/images/inlet_housing_3.jpg "Inlet Housing Gasket")
+
 ## Step 8
 
 Locate the Inlet Housing [6] and Outlet Housing [6] on opposite sides of the chamber so that the sample inlet channel and outlet channel are aligned. Secure loosely in place using 4 Hex Socket Cap Screws [11] for each housing. Carefully tighten the screws in turn to create a watertight seal between the housing and the chamber.
+
+![Chamber Inlet Outlet](./assets/images/chamber_0.jpg "Chamber Inlet Outlet")
 
 ## Step 9
 
 Locate Blank Inserts [2] into any unused channels of the chamber. Secure loosely in place using 4 Hex Socket Cap Screws [11] for each housing. Carefully tighten the screws in turn to create a watertight seal between the housing and the chamber.
 
+![Chamber Blank Housing](./assets/images/chamber_1.jpg "Chamber Blank Housing")
 ## Step 10
 
 Locate an O-Ring on the connector thread of the transducers used in the experiment and locate the transducers in the Transducer Housings [3]. Add a second O-Ring onto the connector thread of the transducer housing and screw the connector into the cable or adaptor before locating the housing in the chamber. Secure loosely in place using 4 Hex Socket Cap Screws [11] for each housing. Carefully tighten the screws in turn to create a watertight seal between the housing and the chamber.
