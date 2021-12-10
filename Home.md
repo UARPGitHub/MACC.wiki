@@ -13,7 +13,12 @@ The original MACC was manufactured using an Objet1000 Multi-Material PolyJet 3D 
 The assembly guide can be found [here](wiki/AssemblyGuide).
 
 ## License
+[![CC BY 4.0][cc-by-image]][cc-by] 
 
-Revisit: need to add the license here - TBD.
+This work is licensed under a
+[Creative Commons Attribution 4.0 International License][cc-by].
+
+[cc-by]: http://creativecommons.org/licenses/by/4.0/
+[cc-by-image]: https://i.creativecommons.org/l/by/4.0/88x31.png
 
 [1] Revisit: Insert paper reference when published.
