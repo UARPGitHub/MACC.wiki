@@ -31,4 +31,4 @@ This work is licensed under a
 [cc-by]: http://creativecommons.org/licenses/by/4.0/
 [cc-by-image]: https://i.creativecommons.org/l/by/4.0/88x31.png
 
-[1] Revisit: Insert paper reference when published.
+[1] Smith, E.; Nie, L.; McLaughlan, J.; Clegg, H.; Carpenter, T.; Cowell, D.; Evans, S.; Frangi, A.F.; Freear, S. An Open Access Chamber Designed for the Acoustic Characterisation of Microbubbles. Appl. Sci. 2022, 12, 1818. https://doi.org/10.3390/app12041818
